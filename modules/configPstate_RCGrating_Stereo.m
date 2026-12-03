@@ -28,8 +28,7 @@ Pstate.param{end+1} = {'mask_type'   'string'   'none'       1                ''
 Pdoc.param{end+1}='mask; options: none, gauss, disc';
 Pstate.param{end+1} = {'mask_radius' 'float'      6       0                'deg'};
 Pdoc.param{end+1}='mask radius';
-Pstate.param{end+1} = {'contrast'    'float'     100       1                '%'};
-Pdoc.param{end+1}='contrast';
+
 
 Pstate.param{end+1} = {'x_pos2'       'int'      800       0                'pixels'};
 Pdoc.param{end+1}='center x coord';
@@ -43,8 +42,6 @@ Pstate.param{end+1} = {'mask_type2'   'string'   'none'       1                '
 Pdoc.param{end+1}='mask; options: none, gauss, disc';
 Pstate.param{end+1} = {'mask_radius2' 'float'      6       0                'deg'};
 Pdoc.param{end+1}='mask radius2';
-Pstate.param{end+1} = {'contrast2'    'float'     100       1                '%'};
-Pdoc.param{end+1}='contrast';
 
 Pstate.param{end+1} = {'min_ori1'         'int'        0       0                'deg'};
 Pdoc.param{end+1}='minimum orientation';
@@ -52,7 +49,6 @@ Pstate.param{end+1} = {'orirange1'         'int'        360       0             
 Pdoc.param{end+1}='orientation range';
 Pstate.param{end+1} = {'n_ori1'    'int'   16       0                ''};
 Pdoc.param{end+1}='number of orientations';
-
 
 Pstate.param{end+1} = {'min_ori2'         'int'        0       0                'deg'};
 Pdoc.param{end+1}='minimum orientation';
@@ -85,8 +81,6 @@ Pdoc.param{end+1}='spatial frequency spacing: log or lin';
 Pstate.param{end+1} = {'KeepSame_sf'   'int'   0     0                ''};
 Pdoc.param{end+1}='0=vary both eyes independently 1=same value for both eyes ';
 
-
-
 Pstate.param{end+1} = {'min_tp1'   'int'   1       0                'frames'};
 Pdoc.param{end+1}='minimum temporal period';
 Pstate.param{end+1} = {'max_tp1'   'int'   50       0                'frames'};
@@ -117,6 +111,27 @@ Pdoc.param{end+1}='number of phases';
 Pstate.param{end+1} = {'KeepSame_phase'   'int'   0     0                ''};
 Pdoc.param{end+1}='0=vary both eyes independently 1=same value for both eyes ';
 
+Pstate.param{end+1} = {'min_ctr1'   'int'   100       0                ''};
+Pdoc.param{end+1}='minimum contrast';
+Pstate.param{end+1} = {'max_ctr1'   'int'   100       0                ''};
+Pdoc.param{end+1}='maximum contrast';
+Pstate.param{end+1} = {'n_ctr1' 'int'   1       0             ''};
+Pdoc.param{end+1}='number of contrasts';
+Pstate.param{end+1} = {'ctr_domain1'   'string'   'log'       0                ''};
+Pdoc.param{end+1}='contrast spacing: log or lin';
+
+Pstate.param{end+1} = {'min_ctr2'   'int'   100       0                ''};
+Pdoc.param{end+1}='minimum contrast';
+Pstate.param{end+1} = {'max_ctr2'   'int'   100       0                ''};
+Pdoc.param{end+1}='maximum contrast';
+Pstate.param{end+1} = {'n_ctr2' 'int'   1       0             ''};
+Pdoc.param{end+1}='number of contrasts';
+Pstate.param{end+1} = {'ctr_domain2'   'string'   'log'       0                ''};
+Pdoc.param{end+1}='contrast spacing: log or lin';
+
+Pstate.param{end+1} = {'KeepSame_ctr'   'int'   0     0                ''};
+Pdoc.param{end+1}='0=vary both eyes independently 1=same value for both eyes ';
+
 Pstate.param{end+1} = {'h_per'      'int'   40       1                'frames'};
 Pdoc.param{end+1}='number of frames per individual stimulus';
 Pstate.param{end+1} = {'blankProb'    'float'   0.05       0                ''};
@@ -136,7 +151,11 @@ Pstate.param{end+1}= {'StereoDisp'     'int'   0   0       ''};
 Pdoc.param{end+1}='0=stereo, 1=L eye, 2= R eye'; 
 
 Pstate.param{end+1}= {'EyeVary'     'int'   0   0       ''};
+<<<<<<< HEAD
 Pdoc.param{end+1}='Which side stim to vary 0=both, 1=L eye, 2= R eye'; 
+=======
+Pdoc.param{end+1}='Eye fixed or random L/R'; 
+>>>>>>> master
 
 Pstate.param{end+1} = {'Leye_bit'    'int'   1       0                ''};
 Pdoc.param{end+1}='left eye shutter open? 0 - no, 1 - yes';
